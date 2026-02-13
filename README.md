@@ -1,4 +1,4 @@
-# Hi there, I'm Kumar Kartikay 👋
+ # Hi there, I'm Kumar Kartikay 👋
 ## 🚀 React Developer | MERN Stack | Open Source Learner
 
 I love building cool web apps, exploring new tech, and solving problems.
@@ -29,7 +29,7 @@ FastAPI
 
 
 
-##📫 Connect with me
+## 📫 Connect with me
 LinkedIn
 Instagram
 Portfolio
