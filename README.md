@@ -1,16 +1,35 @@
-## Hi there 👋
+#Hi there, I'm Kumar Kartikay 👋
+##🚀 React Developer | MERN Stack | Open Source Learner
 
-<!--
-**Kartikay786/Kartikay786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I love building cool web apps, exploring new tech, and solving problems.
 
-Here are some ideas to get you started:
+##🛠️ Tech Stack
+###💻 Frontend
+React JavaScript HTML CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###⚙️ Backend
+Node.js Express MongoDB
+
+###🧰 Tools
+Git VS Code Postman
+
+🌱 What I'm learning
+Bug Bounty
+AI & Machine Learning
+FastAPI
+####Cloud Deployment
+🚀 Featured Projects
+🔹 Evo_Spacer – Social media app
+👉 https://evospacer.netlify.app
+
+🔹 My Blog Backend – Node + MongoDB + JWT
+
+##📊 GitHub Stats
+
+
+
+
+##📫 Connect with me
+LinkedIn
+Instagram
+Portfolio
